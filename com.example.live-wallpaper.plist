@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.example.live-wallpaper</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/absolute/path/to/live-wallpaper</string>
+        <string>/absolute/path/to/wallpaper.mp4</string>
+        <string>0</string>
+    </array>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>LIVE_WALLPAPER_LOGIN_JOB</key>
+        <string>1</string>
+    </dict>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <dict>
+        <key>SuccessfulExit</key>
+        <false/>
+    </dict>
+    <key>ProcessType</key>
+    <string>Standard</string>
+    <key>LimitLoadToSessionType</key>
+    <string>Aqua</string>
+    <key>StandardOutPath</key>
+    <string>/absolute/path/to/live-wallpaper.log</string>
+    <key>StandardErrorPath</key>
+    <string>/absolute/path/to/live-wallpaper.log</string>
+</dict>
+</plist>

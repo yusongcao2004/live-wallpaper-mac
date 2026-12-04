@@ -1,0 +1,11 @@
+.DS_Store
+/live-wallpaper
+*.o
+*.dSYM/
+*.log
+*.local.plist
+*.mp4
+!/tests/fixtures/black.mp4
+*.mov
+*.m4v
+/.smoke.*
