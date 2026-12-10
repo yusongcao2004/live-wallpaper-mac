@@ -1,5 +1,7 @@
 # live-wallpaper-mac
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 I use a local video as my macOS wallpaper. One player loops one muted clip on one display. The video fills the screen and crops at the edges when the aspect ratios differ. The window sits behind the desktop icons and lets clicks through.
 
 ## Build and play a clip
